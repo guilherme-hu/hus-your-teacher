@@ -737,6 +737,38 @@ export const learningSheets: Material[] = [
     categories: ["Gramática", "Atividades", "Slides"],
     filePath: "/downloads/Comparatives and Superlatives.pdf"
   },
+  {
+    title: "This Time Next Year",
+    description: "Future Continuous para imaginar a vida daqui a um ano",
+    level: "Intermediário",
+    icon: "🔭",
+    categories: ["Gramática", "Vocabulário", "Leitura"],
+    filePath: "/downloads/This Time Next Year.pdf"
+  },
+  {
+    title: "Reported Speech",
+    description: "Como contar o que alguém disse usando o discurso indireto",
+    level: "Intermediário",
+    icon: "💬",
+    categories: ["Gramática", "Atividades", "Slides"],
+    filePath: "/downloads/Reported Speech.pdf"
+  },
+  {
+    title: "Adverbs of Frequency",
+    description: "Advérbios de frequência para falar de hábitos e rotina",
+    level: "Iniciante",
+    icon: "🔁",
+    categories: ["Gramática", "Vocabulário", "Slides"],
+    filePath: "/downloads/Adverbs of Frequency.pdf"
+  },
+  {
+    title: "Movie Night",
+    description: "Gêneros de filmes e conversa sobre cinema",
+    level: "Iniciante",
+    icon: "🍿",
+    categories: ["Vocabulário", "Slides"],
+    filePath: "/downloads/Movie Night.pdf"
+  },
 ];
 
 /** A amostra que a home exibe. Controlada pelo `featured` de cada material. */
