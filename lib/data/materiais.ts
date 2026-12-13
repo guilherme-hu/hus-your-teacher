@@ -737,6 +737,86 @@ export const learningSheets: Material[] = [
     categories: ["Gramática", "Atividades", "Slides"],
     filePath: "/downloads/Comparatives and Superlatives.pdf"
   },
+  {
+    title: "Let's Write",
+    description: "Como escrever frases completas e usar conectores",
+    level: "Iniciante",
+    icon: "✍️",
+    categories: ["Escrita"],
+    filePath: "/downloads/Let's Write.pdf"
+  },
+  {
+    title: "What Will Happen Next?",
+    description: "Expressões sobre o futuro e previsões com will e might",
+    level: "Intermediário",
+    icon: "🔮",
+    categories: ["Vocabulário", "Gramática"],
+    filePath: "/downloads/What Will Happen Next.pdf"
+  },
+  {
+    title: "Christmas Vocabulary",
+    description: "Vocabulário de Natal para contar como você passa a data",
+    level: "Iniciante",
+    icon: "🎅",
+    categories: ["Vocabulário", "Slides"],
+    filePath: "/downloads/Christmas Vocabulary.pdf"
+  },
+  {
+    title: "My Wishes for Next Year",
+    description: "Desejos para o próximo ano com I want to",
+    level: "Iniciante",
+    icon: "🌠",
+    categories: ["Vocabulário"],
+    filePath: "/downloads/My Wishes for Next Year.pdf"
+  },
+  {
+    title: "English at School",
+    description: "Compreensão auditiva na escola e dicas para memorizar vocabulário",
+    level: "Intermediário",
+    icon: "🎧",
+    categories: ["Atividades", "Vocabulário", "Slides"],
+    filePath: "/downloads/English at School.pdf"
+  },
+  {
+    title: "This Time Next Year",
+    description: "Future Continuous para imaginar a vida daqui a um ano",
+    level: "Intermediário",
+    icon: "🔭",
+    categories: ["Gramática", "Vocabulário", "Leitura"],
+    filePath: "/downloads/This Time Next Year.pdf"
+  },
+  {
+    title: "Christmas Traditions",
+    description: "Tradições de Natal e o uso de used to e would",
+    level: "Avançado",
+    icon: "🎄",
+    categories: ["Vocabulário", "Gramática", "Slides"],
+    filePath: "/downloads/Christmas Traditions.pdf"
+  },
+  {
+    title: "Reported Speech",
+    description: "Como contar o que alguém disse usando o discurso indireto",
+    level: "Intermediário",
+    icon: "💬",
+    categories: ["Gramática", "Atividades", "Slides"],
+    filePath: "/downloads/Reported Speech.pdf"
+  },
+  {
+    title: "Adverbs of Frequency",
+    description: "Advérbios de frequência para falar de hábitos e rotina",
+    level: "Iniciante",
+    icon: "🔁",
+    categories: ["Gramática", "Vocabulário", "Slides"],
+    filePath: "/downloads/Adverbs of Frequency.pdf"
+  },
+  {
+    title: "Movie Night",
+    description: "Gêneros de filmes e conversa sobre cinema",
+    level: "Iniciante",
+    icon: "🍿",
+    categories: ["Vocabulário", "Slides"],
+    filePath: "/downloads/Movie Night.pdf"
+  },
 ];
 
 /** A amostra que a home exibe. Controlada pelo `featured` de cada material. */
